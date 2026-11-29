@@ -74,7 +74,7 @@ MyESC 致力于开发创新的开源电子调速器（ESC）技术，通过开�
 | 项目 | 星标 | Forks | 主要语言 | 最后更新 |
 |------|------|-------|----------|----------|
 | [BLDC-Halless](https://github.com/MyESC/BLDC-Halless) | 4 | 2 | C | 2021-03-05 |
-| [BLDC-Filter](https://github.com/MyESC/BLDC-Filter) | 2 | 4 | C | 2021-12-28 |
+| [BLDC-Filter](https://github.com/MyESC/BLDC-Filter) | 2 | 4 | C |  |
 | [MC_LIB](https://github.com/MyESC/MC_LIB) | 10 | 2 | C | 2021-12-28 |
 | [nonliner_float](https://github.com/MyESC/nonliner_float) | 0 | 0 | C | 2022-05-25 |
 | [turbospin](https://github.com/MyESC/turbospin) | 2 | 1 | C | 2024-07-10 |
@@ -87,4 +87,4 @@ MyESC 致力于开发创新的开源电子调速器（ESC）技术，通过开�
 
 ---
 
-*最后更新: 2026年11月28日*
+*最后更新: 2026年11月29日*
